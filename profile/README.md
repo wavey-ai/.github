@@ -2,7 +2,7 @@
 
 Pure-Rust audio, video, image, GIS, speech and media-transport engines, with WASM builds for the browser.
 
-[wavey.ai](https://wavey.ai) · [yl.vin](https://yl.vin) · [Hush](https://wavey.ai/code/hush/) · [EnCodec in the browser](https://wavey.ai/code/encodec-rs/browser-smoke/) · [Folio](https://folio.wavey.ai) · [Needletail](https://needletail.wavey.ai)
+[wavey.ai](https://wavey.ai) · [Hush](https://wavey.ai/code/hush/) · [EnCodec in the browser](https://wavey.ai/code/encodec-rs/browser-smoke/) · [Folio](https://folio.wavey.ai) · [Needletail](https://needletail.wavey.ai)
 
 ### Audio, video, image and codecs
 
