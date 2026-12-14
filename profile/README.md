@@ -37,19 +37,11 @@ Pure-Rust audio, video, image, GIS, speech and media-transport engines, with WAS
 | [**playlists**](https://github.com/wavey-ai/playlists) | Fixed-capacity caches and manifest rendering for LL-HLS playlists and media parts. | Eight workers on an M1 publish 109,083 complete playlist updates per second. |
 | [**raptor-fec**](https://github.com/wavey-ai/raptor-fec) | RaptorQ forward error correction for low-latency datagram transports. | The same datagrams travel over WebTransport and WebRTC data channels. |
 | [**rist-rs**](https://github.com/wavey-ai/rist-rs) | RIST protocol engine in Rust, with librist bindings and C interop tests. | Main-profile plaintext and SRP roles interoperate with librist 0.2.20 in both directions. |
-| [**srt-mesh**](https://github.com/wavey-ai/srt-mesh) | SRT protocol mesh network for distributing live streams to geographic edge and VLAN nodes. | Pure-Rust SRT edge distribution. |
 | [**av-mesh**](https://github.com/wavey-ai/av-mesh) | Cache mesh that replicates LL-HLS slots between regions over RaptorQ. | A recorded two-region run delivered 2,304,000 of 2,304,000 parts. |
 | [**av-contrib**](https://github.com/wavey-ai/av-contrib) | Accepts contributor byte streams and terminates OBS-style RIST/SRT MPEG-TS and RTMP inputs into `av-mesh`. | Bridges standard broadcast encoders directly into RaptorQ mesh relays. |
-| [**av-ingest**](https://github.com/wavey-ai/av-ingest) | Live audio/video ingest service for Wavey pipelines. | Terminates contributor streams into canonical media objects. |
-| [**av-api**](https://github.com/wavey-ai/av-api) | Shared audio ingest and orchestration helpers for Wavey API services. | Common Rust service layer across ingest and relay workers. |
-| [**av-llhls**](https://github.com/wavey-ai/av-llhls) | TypeScript LL-HLS client for SoundKit frames with Opus WASM decode. | Reads `/api/mesh` from seed nodes, scores the edges and tails the best one. |
 | [**rtmp-ingress**](https://github.com/wavey-ai/rtmp-ingress) | Rust RTMP ingest server for live contribution streams. | Feeds RTMP publishers into the Needletail/AV pipeline. |
-| [**whip-whep**](https://github.com/wavey-ai/whip-whep) | Rust WHIP/WHEP WebRTC ingest and egress signaling server. | Paired with [**wrtc**](https://github.com/wavey-ai/wrtc) for browser WebRTC media transport. |
-| [**st2110-caption-gateway**](https://github.com/wavey-ai/st2110-caption-gateway) | Rust SMPTE ST 2110 caption gateway for broadcast workflows. | Bridges broadcast caption streams in pure Rust. |
-| [**relay-session**](https://github.com/wavey-ai/relay-session) | RaptorQ relay sessions across a primary and a secondary parent. | Recovers an object across parents after five lost primary symbols. |
-| [**media-object**](https://github.com/wavey-ai/media-object) | Canonical media-object key and binary envelope for relays. | Key: tenant / stream / track / epoch / group / object / version / SHA-256. |
-| [**frame-header**](https://github.com/wavey-ai/frame-header) | Bit-packed headers for audio packets, in Rust and Objective-C. | A v1 header is 4 bytes. A v2 header is 8 bytes. |
 | [**tcp-changes**](https://github.com/wavey-ai/tcp-changes) | TCP-based ordered changes feed in Rust. | Low-latency state replication between mesh and control nodes. |
+| [**frame-header**](https://github.com/wavey-ai/frame-header) | Bit-packed headers for audio packets, in Rust and Objective-C. | A v1 header is 4 bytes. A v2 header is 8 bytes. |
 | [**shared-rb-js**](https://github.com/wavey-ai/shared-rb-js) | Multi-producer, multi-consumer ring buffer of typed-array frames on a SharedArrayBuffer. | 3,958,511 writes per second in the README benchmark. |
 
 ### Data, geospatial, speech and vision
