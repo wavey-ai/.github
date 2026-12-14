@@ -6,7 +6,7 @@ Pure-Rust audio, video, image, GIS, speech and media-transport engines, with WAS
 
 | Repository | Description | Fact |
 | --- | --- | --- |
-| [**soundkit**](https://github.com/wavey-ai/soundkit) | Pure-Rust FFmpeg replacement (native + WASM, zero C/C++): rewritten FLAC, AAC-LC, Opus, MP3, Vorbis, ALAC and AC-3 codecs; H.264, HEVC, VP9, AV1, ProRes and DNxHD/DNxHR video; MP4/MOV/fMP4/WebM/MPEG-TS/MXF containers; AVIF, HEIF, Camera RAW, photographic develop, linear-light image ops, OKLab palettes and print FX. | 2 ms FLAC blocks, 1 ms Opus Custom, MP3 decoding 2.17% faster per sample than minimp3 C over 60 files, zero-copy Fast-Start MP4/MOV remux and CMAF fMP4 HLS. |
+| [**soundkit**](https://github.com/wavey-ai/soundkit) | Pure-Rust FFmpeg replacement (native and WASM): rewritten FLAC, AAC-LC, Opus, MP3, Vorbis, ALAC and AC-3 audio codecs; H.264, HEVC, VP9, AV1, ProRes and DNx video; MP4/fMP4/WebM/MPEG-TS/MXF containers; AVIF, HEIF, Camera RAW and image processing. | 2 ms FLAC blocks, 1 ms Opus Custom, and MP3 decoding 2.17% faster per sample than minimp3 C over 60 files. |
 | [**quadra-rs**](https://github.com/wavey-ai/quadra-rs) | Pure-Rust NETINT Quadra VPU userspace NVMe driver and hardware video decode, scale and encode SDK. | Zero C/C++ and zero `libxcoder`. |
 | [**encodec-rs**](https://github.com/wavey-ai/encodec-rs) | EnCodec neural audio codec on WebGPU, WASM SIMD and Apple MLX. | Encodes 48 kHz stereo at 3, 6, 12 or 24 kbps. |
 | [**mel-spec**](https://github.com/wavey-ai/mel-spec) | Whisper-compatible mel spectrograms, Kaldi filterbanks and a voice activity detector in Rust. | Whisper log-mel of 11 s of audio takes 1.97 ms on one M1 core. 1,682,115 downloads on crates.io. |
@@ -41,7 +41,7 @@ Pure-Rust audio, video, image, GIS, speech and media-transport engines, with WAS
 
 | Repository | Description | Fact |
 | --- | --- | --- |
-| [**gis**](https://github.com/wavey-ai/gis) | Pure-Rust GIS suite: GeoJSON/WKT, 64-bit `i_overlay` boolean ops, `make_valid`, STR R-tree, Krüger UTM/Albers/WebMercator projections, MVT v2.1 + PMTiles v3, headless PNG/SVG render, KML/KMZ and WASM. | Zero C/C++ dependencies (`GDAL`, `GEOS`, `PROJ`, `Cairo` and `protoc` not required); compiles to `wasm32-unknown-unknown`. |
+| [**gis**](https://github.com/wavey-ai/gis) | Pure-Rust GIS toolkit: GeoJSON/WKT, boolean polygon ops, STR R-tree, UTM/Albers/WebMercator projections, MVT/PMTiles, KML/KMZ and headless PNG/SVG rendering. | Zero C/C++ dependencies (no GDAL, GEOS, PROJ or protoc), with `wasm32` bindings. |
 | [**folio**](https://github.com/wavey-ai/folio) | Data lake for large document ETL: JSON, XML and CSV to SQL reports in the browser. | On a 20-million-row table in PostgreSQL 18, a top-100 sort on any field takes 14 ms in `json2Leaf` rows. |
 | [**asr-api**](https://github.com/wavey-ai/asr-api) | Speech recognition service with a Deepgram-compatible `/v1/listen` API. | One RTX 4000 Ada processed 42.4 hours of cached 16 kHz audio at 78.37× realtime. |
 | [**hush**](https://github.com/wavey-ai/hush) | Mel spectrogram, voice detection and Whisper transcription in the browser. | The audio stays in the browser. |
