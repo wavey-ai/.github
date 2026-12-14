@@ -61,7 +61,6 @@ Pure-Rust audio, video, image, GIS, speech and media-transport engines, with WAS
 | [**zeroth**](https://github.com/wavey-ai/zeroth) | OIDC identity provider and social login broker for Cloudflare Workers and D1. | Passkeys, PKCE and ES256 tokens with key rotation, inside the 10 ms Workers Free CPU limit. |
 | [**http-pack**](https://github.com/wavey-ai/http-pack) | Binary framing for HTTP/1.1, HTTP/2 and HTTP/3 messages (HPK1 format). | The receiver rebuilds HTTP/1.1 and streams the body with chunked encoding. |
 | [**aws-mocks**](https://github.com/wavey-ai/aws-mocks) | Loopback-only AWS service mocks (Cognito, SQS, Transcribe, DynamoDB) for local stacks and tests. | Paired with [**s3-memory**](https://github.com/wavey-ai/s3-memory) for zero-cloud integration testing. |
-| [**lastcommit**](https://github.com/wavey-ai/lastcommit) | Cloudflare Worker that makes chosen private repositories public after a set time with no maintainer commits. | Dry run is the default. Repositories change only when `LASTCOMMIT_ARMED` is true. |
 
 ### More public crates and services
 
