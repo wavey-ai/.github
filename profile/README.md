@@ -61,7 +61,7 @@ Pure-Rust audio, video, image, GIS, speech and media-transport engines, with WAS
 
 | Repository | Role |
 | --- | --- |
-| [**flac**](https://github.com/wavey-ai/flac) · [**boxer**](https://github.com/wavey-ai/boxer) · [**access-unit**](https://github.com/wavey-ai/access-unit) | Pure-Rust FLAC codec, fMP4 CMAF boxing and audio/video access-unit framing |
+| [**boxer**](https://github.com/wavey-ai/boxer) · [**access-unit**](https://github.com/wavey-ai/access-unit) | Pure-Rust fMP4 CMAF boxing and audio/video access-unit framing |
 | [**frame-header**](https://github.com/wavey-ai/frame-header) · [**au-tx**](https://github.com/wavey-ai/au-tx) | Bit-packed 4/8-byte audio packet headers (Rust/Obj-C) and macOS AudioUnit Tx/Rx |
 | [**rtmp-ingress**](https://github.com/wavey-ai/rtmp-ingress) · [**tcp-changes**](https://github.com/wavey-ai/tcp-changes) | RTMP contribution ingest server and TCP-based ordered changes feed |
 | [**object-api**](https://github.com/wavey-ai/object-api) · [**object-store**](https://github.com/wavey-ai/object-store) · [**hyper-upload**](https://github.com/wavey-ai/hyper-upload) | S3 / MinIO upload, object-storage meta-service and streaming upload layer |
